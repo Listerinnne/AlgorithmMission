@@ -8,7 +8,7 @@
         <summary><strong>1회차</strong> 26.06.29</summary>
         <ul>
           <li><a href="https://school.programmers.co.kr/learn/courses/30/lessons/181850">PRGMS_정수 부분</a></li>
-          <li><a href="">PRGMS_</a></li>
+          <li><a href="https://school.programmers.co.kr/learn/courses/30/lessons/181877">PRGMS_대문자로 바꾸기</a></li>
         </ul>
       </details>
     </td>
